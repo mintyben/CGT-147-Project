@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/benmi/OneDrive/Documents/Unreal Projects/CGT_147_Project/Content/SuburbNeighborhoodHousePack/Maps/DemoMap_Night.umap",
+				"C:/Users/benmi/OneDrive/Documents/Unreal Projects/CGT_147_Project/Content/SuburbNeighborhoodHousePack/Maps/DemoMap_Night_BuiltData.uasset",
+				"C:/Users/benmi/OneDrive/Documents/Unreal Projects/CGT_147_Project/Content/SuburbNeighborhoodHousePack/Maps/DemoMap_Day_BuiltData.uasset",
+				"C:/Users/benmi/OneDrive/Documents/Unreal Projects/CGT_147_Project/Content/SuburbNeighborhoodHousePack/Maps/DemoMap_Day.umap",
+				"C:/Users/benmi/OneDrive/Documents/Unreal Projects/CGT_147_Project/Content/SuburbNeighborhoodHousePack/Maps/DemoMap_Day_Lumen.umap"
+			]
+		}
+	]
+}
